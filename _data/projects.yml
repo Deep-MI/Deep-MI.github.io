@@ -130,7 +130,7 @@
   description: >
     State-of-the-Art framework for medical image translation (e.g. FLAIR generation) optimizing for information fidelity rather than perceptual realism (and thus noise replication).
   image: /static/img/research/yoda/teaser_FLAIR.jpg
-  url: https://github.com/deep-mi/yoda
+  url: https://srassmann.github.io/papers/yoda/
   github: deep-mi/YODA
   
 - id: yado

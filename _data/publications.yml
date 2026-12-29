@@ -95,6 +95,9 @@
   doi: '10.1109/TMI.2025.3650412'
   pdf: 'https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11322583'
   github: 'deep-mi/YODA'
+  links:
+   - name: Project page
+     url: https://srassmann.github.io/papers/yoda/
 
 - id: 'pollak_2025'
   authors: '**Pollak C**, **Kügler D**, Bauer T, Rüber T, **Reuter M**'
